@@ -1,0 +1,9 @@
+﻿Subject: Application - [ROLE] - [NAME]
+Hello [Recruiter Name],
+I am applying for [ROLE] at [COMPANY].
+I bring experience in [SKILLS/DOMAIN] and delivered [IMPACT].
+My resume is attached for your review.
+Thank you for your time and consideration.
+Regards,
+[NAME]
+[PHONE] | [LINKEDIN]

@@ -1,0 +1,22 @@
+{
+  "name": "resume",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pdf:index": "node scripts/export-pdf.mjs resume/index.html resume/resume.pdf",
+    "ats": "node scripts/ats-optimize.mjs --file resume/post.md",
+    "ats:watch": "node scripts/ats-watch.mjs",
+    "ats:url": "node scripts/ats-optimize.mjs --url",
+    "pdf:ats": "node scripts/export-pdf.mjs resume/optimized.html resume/resume_ats.pdf && node scripts/set-pdf-meta.mjs resume/resume_ats.pdf",
+    "docx:ats": "node scripts/export-docx.mjs",
+    "build:ats": "npm run ats && npm run pdf:ats && npm run docx:ats"
+  },
+  "devDependencies": {
+    "playwright": "^1.47.2"
+  },
+  "dependencies": {
+    "docx": "^8.5.0",
+    "pdfinfo": "^0.0.3"
+  }
+}

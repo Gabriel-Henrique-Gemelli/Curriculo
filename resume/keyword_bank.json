@@ -1,0 +1,167 @@
+{
+  "java": {
+    "aliases": ["Java", "Java 8", "Java 11", "Java 17", "JDK 17"],
+    "category": "language",
+    "priority": 10
+  },
+  "spring boot": {
+    "aliases": ["Spring Boot", "Spring"],
+    "category": "framework",
+    "priority": 10
+  },
+  "spring cloud": {
+    "aliases": ["Spring Cloud"],
+    "category": "framework",
+    "priority": 8
+  },
+  "spring security": {
+    "aliases": ["Spring Security"],
+    "category": "framework",
+    "priority": 8
+  },
+  "gcp": {
+    "aliases": ["GCP", "Google Cloud Platform", "Google Cloud"],
+    "category": "devops",
+    "priority": 9
+  },
+  "cassandra": {
+    "aliases": ["Cassandra"],
+    "category": "data",
+    "priority": 9
+  },
+  "english": {
+    "aliases": ["English", "English Advanced", "Advanced English", "Ingles", "Ingles avancado"],
+    "category": "language",
+    "priority": 8
+  },
+  "node.js": {
+    "aliases": ["Node.js", "NodeJS", "Node"],
+    "category": "framework",
+    "priority": 7
+  },
+  "nestjs": {
+    "aliases": ["NestJS", "Nest.js"],
+    "category": "framework",
+    "priority": 7
+  },
+  "apis rest": {
+    "aliases": ["APIs REST", "API REST", "REST API", "RESTful"],
+    "category": "architecture",
+    "priority": 9
+  },
+  "postgresql": {
+    "aliases": ["PostgreSQL", "Postgres"],
+    "category": "data",
+    "priority": 8
+  },
+  "mysql": {
+    "aliases": ["MySQL"],
+    "category": "data",
+    "priority": 6
+  },
+  "sql": {
+    "aliases": ["SQL"],
+    "category": "data",
+    "priority": 7
+  },
+  "docker": {
+    "aliases": ["Docker"],
+    "category": "devops",
+    "priority": 7
+  },
+  "kubernetes": {
+    "aliases": ["Kubernetes", "K8s"],
+    "category": "devops",
+    "priority": 6
+  },
+  "aws": {
+    "aliases": ["AWS", "Amazon Web Services"],
+    "category": "devops",
+    "priority": 6
+  },
+  "maven": {
+    "aliases": ["Maven"],
+    "category": "build",
+    "priority": 6
+  },
+  "flyway": {
+    "aliases": ["Flyway"],
+    "category": "build",
+    "priority": 7
+  },
+  "junit": {
+    "aliases": ["JUnit", "JUnit 5"],
+    "category": "testing",
+    "priority": 8
+  },
+  "mockito": {
+    "aliases": ["Mockito"],
+    "category": "testing",
+    "priority": 7
+  },
+  "jacoco": {
+    "aliases": ["JaCoCo"],
+    "category": "testing",
+    "priority": 6
+  },
+  "postman": {
+    "aliases": ["Postman"],
+    "category": "testing",
+    "priority": 6
+  },
+  "openapi": {
+    "aliases": ["OpenAPI", "Springdoc OpenAPI", "Swagger", "Swagger/OpenAPI"],
+    "category": "docs",
+    "priority": 6
+  },
+  "logback": {
+    "aliases": ["Logback"],
+    "category": "observability",
+    "priority": 5
+  },
+  "log4j2": {
+    "aliases": ["Log4j2", "Log4j"],
+    "category": "observability",
+    "priority": 5
+  },
+  "kafka": {
+    "aliases": ["Kafka"],
+    "category": "messaging",
+    "priority": 6
+  },
+  "rabbitmq": {
+    "aliases": ["RabbitMQ"],
+    "category": "messaging",
+    "priority": 6
+  },
+  "resilience4j": {
+    "aliases": ["Resilience4j"],
+    "category": "architecture",
+    "priority": 6
+  },
+  "ci/cd": {
+    "aliases": ["CI/CD", "CICD", "GitHub Actions", "GitLab CI", "Jenkins"],
+    "category": "cicd",
+    "priority": 6
+  },
+  "git": {
+    "aliases": ["Git"],
+    "category": "cicd",
+    "priority": 5
+  },
+  "solid": {
+    "aliases": ["SOLID"],
+    "category": "architecture",
+    "priority": 6
+  },
+  "clean code": {
+    "aliases": ["Clean Code"],
+    "category": "architecture",
+    "priority": 6
+  },
+  "design patterns": {
+    "aliases": ["Design Patterns", "Padroes de Projeto"],
+    "category": "architecture",
+    "priority": 5
+  }
+}

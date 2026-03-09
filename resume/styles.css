@@ -1,0 +1,157 @@
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  line-height: 1.3;
+  color: #111111;
+  background: #f2f2f2;
+}
+
+.page {
+  width: 180mm;
+  margin: 10mm auto;
+  padding: 12mm 14mm;
+  background: #ffffff;
+  box-shadow: 0 0 0 1px #e0e0e0;
+}
+
+.header {
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+  letter-spacing: 0.02em;
+}
+
+.title {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.contact {
+  margin: 0;
+  color: #444444;
+  font-size: 10.5px;
+}
+
+.core-experience {
+  margin: 6px 0 0;
+  font-size: 10.5px;
+  color: #333333;
+  text-align: center;
+}
+
+.section {
+  margin-top: 12px;
+}
+
+.section h2 {
+  margin: 0 0 6px;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-bottom: 1px solid #bdbdbd;
+  padding-bottom: 4px;
+}
+
+.section p {
+  margin: 0;
+}
+
+.skills-list {
+  margin: 0;
+  padding-left: 16px;
+  column-count: 2;
+  column-gap: 16px;
+}
+
+.skills-list li {
+  margin: 0 0 3px;
+  break-inside: avoid;
+}
+
+.job {
+  margin-bottom: 10px;
+  page-break-inside: avoid;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.job-role {
+  margin: 0;
+  font-weight: 700;
+}
+
+.job-company {
+  margin: 0;
+  color: #444444;
+}
+
+.job-dates {
+  margin: 0;
+  font-weight: 600;
+  color: #444444;
+  text-align: right;
+}
+
+.job ul {
+  margin: 6px 0 0 16px;
+  padding: 0;
+}
+
+.job li {
+  margin: 0 0 4px;
+}
+
+.education {
+  margin: 0 0 4px;
+}
+
+.project {
+  margin-top: 6px;
+  page-break-inside: avoid;
+}
+
+.project-title {
+  margin: 0 0 2px;
+  font-weight: 700;
+}
+
+strong {
+  font-weight: 700;
+}
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+
+  .page {
+    margin: 0;
+    width: auto;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .job,
+  .project {
+    page-break-inside: avoid;
+  }
+}
